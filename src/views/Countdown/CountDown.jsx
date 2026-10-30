@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "./Countdown.css";
 
 export const Countdown = () => {
-  const targetDate = new Date("2026-10-24T09:30:00").getTime();
+  const targetDate = new Date("2026-10-24T10:00:00").getTime();
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
     hours: 0,
